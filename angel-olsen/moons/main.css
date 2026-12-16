@@ -3,7 +3,7 @@
 }
 
 img {
-  /* max-width: 100%; */
+  max-width: 100%;
   max-height: 100%;
 }
 
@@ -26,8 +26,9 @@ a {
 .scroller, .intermission {
   /* background-image: url(img/angel-moon-clouds.gif); */
   /* background-image: url(img/angel-wave-ocean.gif); */
-  background-image: url(img/angel-wind-trees.gif);
+  /* background-image: url(img/angel-wind-trees.gif); */
   /* background-image: url(img/angel-stars.gif); */
+  background-color:black;
   /* background-size: auto 100vh; */
   /* background-size: auto 33.3333vh; */
   background-size: auto 25vh;
@@ -252,8 +253,8 @@ a {
   height:550px; */
   /* object-fit: cover; */
 
-  height:60px;
-  width:60px;
+  height:100px;
+  width:150px;
 
   /* width:100%;
   height:100%; */
@@ -270,6 +271,12 @@ a {
   /* pointer-events: none; */
 
   /* padding:10px; */
+  /* overflow: hidden; */
+}
+
+.exaltation.text {
+  width:90%;
+  overflow: visible;
 }
 
 .exaltation img {
