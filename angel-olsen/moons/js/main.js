@@ -76,11 +76,26 @@ $(document).ready(function() {
   // Start slightly offset so the user can immediately scroll up or down
   // $container.scrollTop(1);
 
+  $( ".draggable" ).hover(
+    function() {
+      if($(this).hasClass('active')){
+
+      } else {
+        $( this ).children('.enhanced').addClass( "hover" );
+      }
+    }, function() {
+      $( this ).children('.enhanced').removeClass( "hover" );
+    }
+  );
+
   $('.draggable').on('mouseup', function () {
+    $(this).addClass('active');
     $(this).children('.enhanced').addClass('active');
+    $(this).children('.enhanced').removeClass('hover');
   });
 
   $('.enhanced').on('click', function () {
+    $('.draggable').removeClass('active');
     $(this).removeClass('active');
     console.log('test');
   });
