@@ -15,7 +15,7 @@ body {
   /* color:royalblue; */
   /* background-size: auto 100vh; */
   /* background-size: auto 33.3333vh; */
-  background-size: auto 20vh;
+  background-size: auto 25vh;
   background-position: top center;
 }
 
@@ -25,6 +25,16 @@ body.midnight {
   /* background-image: url(img/angel-wave-ocean.gif); */
   /* background-image: url(img/angel-wind-trees.gif); */
   /* background-image: url(img/angel-stars.gif); */
+}
+
+.background-fade {
+  position: fixed;
+  background:#141417;
+  opacity:.3;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
 }
 
 a {
@@ -214,6 +224,10 @@ a {
   justify-content: center;
   align-items: center;
   pointer-events: none;
+}
+
+.handle:hover {
+  /* opacity:0; */
 }
 
 .exaltation.text {

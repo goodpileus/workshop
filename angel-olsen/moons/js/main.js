@@ -32,12 +32,12 @@ $(document).ready(function() {
     moveRandomly($(this), $('.exaltation-wrap'));
   });
 
-  $( ".draggable" ).hover(
+  $( ".exaltation" ).hover(
     function() {
       if($(this).hasClass('active')){
 
       } else {
-        $( this ).children('.enhanced').addClass( "hover" );
+        $( this ).children('.enhanced').addClass("hover");
       }
     }, function() {
       $( this ).children('.enhanced').removeClass( "hover" );
